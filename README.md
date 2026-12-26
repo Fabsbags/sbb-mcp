@@ -1,4 +1,6 @@
 # sbb-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fabsbags-sbb-mcp-a929f168/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fabsbags-sbb-mcp-a929f168)
+
 
 > **This package is now an alias for [`swisstrip-mcp`](https://www.npmjs.com/package/swisstrip-mcp).**
 > New users should install `swisstrip-mcp` directly: it is the canonical SwissTrip MCP client.
